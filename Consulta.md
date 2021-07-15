@@ -7,7 +7,8 @@ Una interfaz () es sintácticamente similar a una clase abstracta, en la que pue
 Por lo tanto, una interfaz especifica qué se debe hacer, pero no cómo hacerlo. Una vez que se define una interfaz, cualquier cantidad de clases puede implementarla. Además, una clase puede implementar cualquier cantidad de interfaces.
 
 Para implementar una interfaz, una clase debe proporcionar cuerpos (implementaciones) para los métodos descritos por la interfaz. Cada clase es libre de determinar los detalles de su propia implementación. Dos clases pueden implementar la misma interfaz de diferentes maneras, pero cada clase aún admite el mismo conjunto de métodos. Por lo tanto, el código que tiene conocimiento de la interfaz puede usar objetos de cualquier clase, ya que la interfaz con esos objetos es la misma.
-## 1.2. interface en el nuevo JDK:
+
+# ## 1.2. interface en el nuevo JDK:
 Antes de continuar, se necesita hacer un punto importante. JDK 8 agregó una función a interface que hizo un cambio significativo en sus capacidades. Antes de JDK 8, una interfaz no podía definir ninguna implementación de ningún tipo. Por lo tanto, antes de JDK 8, una interfaz podría definir solo el qué, pero no el cómo, como se acaba de describir. JDK 8 cambió esto.
 
 Hoy, es posible agregar una implementación predeterminada a un método de interfaz. Además, ahora se admiten los métodos de interfaz estática y, a partir de JDK 9, una interfaz también puede incluir métodos privados. Por lo tanto, ahora es posible que la interfaz especifique algún comportamiento.
@@ -26,8 +27,9 @@ tipo varN = valor;
 }
 
 
-2.Consultar a nivel de conceptos y ejemplos la implementación del principio de Interface segregation
-2.1Que es?
+# 2.Consultar a nivel de conceptos y ejemplos la implementación del principio de Interface segregation
+
+# 2.1Que es?
 El Principio de Segregación de Interfaces, también conocido como Principio de Separación de Interfaces, Interface Segregation Principle o ISP, es el cuarto de los principios SOLID de la programación orientada a objetos. Éste reza:
 
 «Los objetos no deberían verse forzados a depender de interfaces que no utilizan»
@@ -35,7 +37,7 @@ El Principio de Segregación de Interfaces, también conocido como Principio de 
 Esto viene a decir que cuando creamos interfaces (protocolos) para definir comportamientos, los objetos que se conforman a ellos no deberían verse forzados a implementar métodos que no va a utilizar.
 
 Pero ojo, porque la definición original no se refiere a los objetos que se conforman a la interfaz en sí, si no a aquellos que utilizan la interfaz. Lee el artículo hasta el final, ya que te lo explicaré con un par de ejemplos para que entiendas la diferencia a la perfección.
-2.2Ejemplo:
+# 2.2Ejemplo:
 Database:
 
 protocol Database {
@@ -57,7 +59,7 @@ final class PostListViewController: UIViewController {
 }
 Suponiendo que la aplicación sobre el blog utiliza CoreData como motor de persistencia, lo único que tendríamos que hacer es que crear una implementación del protocolo Database que, por debajo, utilice CoreData e inyectar esta implementación en el PostListViewController a través de su método init.
 
-BIBLIOGRAFIAS:
+# BIBLIOGRAFIAS:
 https://javadesdecero.es/intermedio/interfaces-ejemplos/
 https://alexandrefreire.com/principios-solid/segregacion-interfaces/
 
